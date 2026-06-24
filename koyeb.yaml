@@ -1,0 +1,30 @@
+name: ukh-cyber-bot
+region: fra
+type: web
+env:
+  - key: BOT_NAME
+    value: UKH Cyber Bot
+  - key: OWNER_NUMBER
+    value: "94763896796"
+  - key: OWNER_NAME
+    value: Bimsara Chamodya
+  - key: MODE
+    value: public
+  - key: ANTI_DELETE
+    value: "true"
+  - key: AUTO_READ
+    value: "false"
+  - key: PREFIX
+    value: ""
+  - key: PANEL_URL
+    value: "https://ukh.netlify.app"
+  - key: TZ
+    value: Asia/Colombo
+  - key: MAX_FILE_SIZE
+    value: "50"
+ports:
+  - port: 3001
+    protocol: http
+scalings:
+  min: 1
+  max: 1
